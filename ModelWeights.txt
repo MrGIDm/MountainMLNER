@@ -1,0 +1,3 @@
+ModelWeight: 30,6 Mb.
+Link to download 'custom_ner_model':
+https://drive.google.com/file/d/1AGW_b9ZkfvwaD6M_xcZ-43s7Ajzr_sl4/view?usp=drive_link

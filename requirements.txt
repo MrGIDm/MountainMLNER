@@ -1,0 +1,7 @@
+# Python requirements for Mountain NER Project
+# To download the spacy model, run:
+# python -m spacy download en_core_web_md
+
+spacy>=3.5.0
+jupyter>=1.0.0
+notebook>=6.5.0

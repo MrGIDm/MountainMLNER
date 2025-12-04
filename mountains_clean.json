@@ -1,0 +1,7002 @@
+[
+  {
+    "text": "Mount Rainier was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Sudetes.",
+    "entities": [
+      [
+        28,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "Drakensberg is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "Caucasus Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "Jura Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "Himalayas stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Blue Ridge Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Saint Elias Mountains for a week.",
+    "entities": [
+      [
+        14,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "John works at Google in California.",
+    "entities": []
+  },
+  {
+    "text": "Black Forest towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Blue Ridge Mountains passes.",
+    "entities": [
+      [
+        28,
+        48,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "Trekking through Appalachian Mountains was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Himalayas in university.",
+    "entities": [
+      [
+        25,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Blue Ridge Mountains for a week.",
+    "entities": [
+      [
+        14,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "The Karakoram are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Dolomites.",
+    "entities": [
+      [
+        28,
+        37,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Hindu Kush passes.",
+    "entities": [
+      [
+        28,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Rhodope Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Rocky Mountains.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Sierra Nevada are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Rocky Mountains in university.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "Mount McKinley is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Great Dividing Range requires proper equipment.",
+    "entities": [
+      [
+        9,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "The beauty of Kunlun Mountains is truly majestic.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "The Pindus Mountains are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Matterhorn.",
+    "entities": [
+      [
+        28,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Adirondacks stretch across several countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Vosges.",
+    "entities": [
+      [
+        28,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of K2.",
+    "entities": [
+      [
+        28,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "We climbed Sudetes during our vacation.",
+    "entities": [
+      [
+        11,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Scandinavian Mountains ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "The Vosges are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Rocky Mountains.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "Sudetes is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        7,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Zagros Mountains in university.",
+    "entities": [
+      [
+        25,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "Tatra Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Cascade Range are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Rocky Mountains in university.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Hindu Kush with friends.",
+    "entities": [
+      [
+        25,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Tatra Mountains for a week.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Carpathians stretch across several countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The Elbrus ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Kunlun Mountains.",
+    "entities": [
+      [
+        25,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "Microsoft released a new product yesterday.",
+    "entities": []
+  },
+  {
+    "text": "We climbed Andes during our vacation.",
+    "entities": [
+      [
+        11,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "The beauty of Brooks Range is truly majestic.",
+    "entities": [
+      [
+        14,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Zagros Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "North Africa borders the Mediterranean.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "Mount Everest is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Appalachian Mountains is spectacular.",
+    "entities": [
+      [
+        22,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "The Atlas Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Adirondacks towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Sierra Madre.",
+    "entities": [
+      [
+        28,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sierra Nevada offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of K2 with friends.",
+    "entities": [
+      [
+        25,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Apennines someday.",
+    "entities": [
+      [
+        20,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Atlas Mountains.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tian Shan was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Atlas Mountains with friends.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Matterhorn someday.",
+    "entities": [
+      [
+        20,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Scandinavian Mountains was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        39,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Pindus Mountains for a week.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "Brooks Range stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The mountain range of Elbrus is spectacular.",
+    "entities": [
+      [
+        22,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Denali.",
+    "entities": [
+      [
+        28,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Karakoram.",
+    "entities": [
+      [
+        37,
+        46,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sierra Nevada is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Altai Mountains last summer.",
+    "entities": [
+      [
+        15,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mount Rainier are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sudetes form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "The Great Dividing Range form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The summit of Carpathians is covered in snow.",
+    "entities": [
+      [
+        14,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The view from Atlas Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Kilimanjaro.",
+    "entities": [
+      [
+        28,
+        39,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "The Hindu Kush offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Taurus Mountains towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Zagros Mountains for a week.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Altai Mountains last summer.",
+    "entities": [
+      [
+        15,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Pindus Mountains is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Pyrenees is spectacular.",
+    "entities": [
+      [
+        22,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of Mont Blanc are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The Adirondacks ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "Adirondacks stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "Appalachian Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "Matterhorn has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "Appalachian Mountains is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Altai Mountains someday.",
+    "entities": [
+      [
+        20,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Brooks Range passes.",
+    "entities": [
+      [
+        28,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I went to the beach for vacation.",
+    "entities": []
+  },
+  {
+    "text": "Northern Italy has delicious cuisine.",
+    "entities": []
+  },
+  {
+    "text": "Sierra Madre is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Apennines stretch across several countries.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kilimanjaro attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Pamir Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Matterhorn was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "The Tian Shan are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Alps form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mont Blanc was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "The Caucasus Mountains region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Pyrenees with friends.",
+    "entities": [
+      [
+        25,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to go back to Mont Blanc next year.",
+    "entities": [
+      [
+        21,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "The Jura Mountains are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Mont Blanc in university.",
+    "entities": [
+      [
+        25,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Mont Blanc in university.",
+    "entities": [
+      [
+        25,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "Mount Fuji is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I visited Paris last summer.",
+    "entities": []
+  },
+  {
+    "text": "Mount McKinley offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Scandinavian Mountains are slowly receding.",
+    "entities": [
+      [
+        16,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "Kilimanjaro is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "The Karakoram ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Atlas Mountains for a week.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Himalayas towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Apennines for a week.",
+    "entities": [
+      [
+        14,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "Kilimanjaro attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "Zagros Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Blue Ridge Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "The mountain range of Alps is spectacular.",
+    "entities": [
+      [
+        22,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Elbrus form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Zagros Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Zagros Mountains for a week.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Ethiopian Highlands for a week.",
+    "entities": [
+      [
+        14,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of Mount Rainier are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Ethiopian Highlands form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "I took amazing photos at Blue Ridge Mountains.",
+    "entities": [
+      [
+        25,
+        45,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "Kilimanjaro stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "Tian Shan stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Taurus Mountains stretch across several countries.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Pamir Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Aconcagua are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "The Andes region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Aconcagua stretch across several countries.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Elbrus in university.",
+    "entities": [
+      [
+        25,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of K2 is spectacular.",
+    "entities": [
+      [
+        22,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caucasus Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Steve Jobs founded Apple Computer.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Blue Ridge Mountains.",
+    "entities": [
+      [
+        37,
+        57,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "Mount Everest is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Scandinavian Mountains.",
+    "entities": [
+      [
+        37,
+        59,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Vosges last summer.",
+    "entities": [
+      [
+        15,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "The mountain range of Sierra Madre is spectacular.",
+    "entities": [
+      [
+        22,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Sierra Madre requires proper equipment.",
+    "entities": [
+      [
+        9,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "Kunlun Mountains has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Northern Italy has delicious cuisine.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "I visited Paris last summer.",
+    "entities": []
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of K2 are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Sierra Nevada passes.",
+    "entities": [
+      [
+        28,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "The Saint Elias Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Apennines ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of Mount Rainier are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "Trekking through Ural Mountains was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Apennines stretch across several countries.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Elbrus.",
+    "entities": [
+      [
+        28,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "We climbed K2 during our vacation.",
+    "entities": [
+      [
+        11,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "We climbed Altai Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "Denali towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Ethiopian Highlands are slowly receding.",
+    "entities": [
+      [
+        16,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Rhodope Mountains with friends.",
+    "entities": [
+      [
+        25,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Drakensberg in university.",
+    "entities": [
+      [
+        25,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Brooks Range towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The Tian Shan stretch across several countries.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "Blue Ridge Mountains towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "Mount McKinley stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mont Blanc are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "The Mount Fuji form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Mount Fuji in university.",
+    "entities": [
+      [
+        25,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Kunlun Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "The Kilimanjaro form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Apennines someday.",
+    "entities": [
+      [
+        20,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Sudetes requires proper equipment.",
+    "entities": [
+      [
+        9,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "John works at Google in California.",
+    "entities": []
+  },
+  {
+    "text": "Microsoft released a new product yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The Zagros Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Altai Mountains.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Blue Ridge Mountains.",
+    "entities": [
+      [
+        28,
+        48,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Cascade Range is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Ural Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Denali form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Rocky Mountains has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "K2 is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        2,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "John works at Google in California.",
+    "entities": []
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "Taurus Mountains is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "The Pyrenees are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Mount Fuji are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Taurus Mountains in university.",
+    "entities": [
+      [
+        25,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "I took amazing photos at Kilimanjaro.",
+    "entities": [
+      [
+        25,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kilimanjaro offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "Zagros Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Appalachian Mountains was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The summit of Kunlun Mountains is covered in snow.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Carpathians are slowly receding.",
+    "entities": [
+      [
+        16,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Ural Mountains.",
+    "entities": [
+      [
+        37,
+        51,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Cascade Range is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Rhodope Mountains is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Himalayas passes.",
+    "entities": [
+      [
+        28,
+        37,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "The Brooks Range stretch across several countries.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Drakensberg was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Pyrenees was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "I took amazing photos at Zagros Mountains.",
+    "entities": [
+      [
+        25,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The summit of Great Dividing Range is covered in snow.",
+    "entities": [
+      [
+        14,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Aconcagua is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Andes region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The summit of Taurus Mountains is covered in snow.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Sierra Madre during our vacation.",
+    "entities": [
+      [
+        11,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "The Matterhorn ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The summit of Southern Alps is covered in snow.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Kunlun Mountains.",
+    "entities": [
+      [
+        37,
+        53,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Brooks Range next year.",
+    "entities": [
+      [
+        21,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Pamir Mountains are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of K2 in university.",
+    "entities": [
+      [
+        25,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The beauty of Vosges is truly majestic.",
+    "entities": [
+      [
+        14,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Elbrus ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Aconcagua is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Zagros Mountains stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sudetes offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "Steve Jobs founded Apple Computer.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Aconcagua someday.",
+    "entities": [
+      [
+        20,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Alps ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Hindu Kush was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Matterhorn.",
+    "entities": [
+      [
+        25,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Carpathians are slowly receding.",
+    "entities": [
+      [
+        16,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Pyrenees is covered in snow.",
+    "entities": [
+      [
+        14,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Tatra Mountains passes.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Brooks Range is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mont Blanc are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Taurus Mountains was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "Ethiopian Highlands is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Appalachian Mountains passes.",
+    "entities": [
+      [
+        28,
+        49,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Mount Rainier are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Blue Ridge Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Apennines requires proper equipment.",
+    "entities": [
+      [
+        9,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Cascade Range with friends.",
+    "entities": [
+      [
+        25,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Hindu Kush is spectacular.",
+    "entities": [
+      [
+        22,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Tian Shan someday.",
+    "entities": [
+      [
+        20,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "Sierra Madre attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Drakensberg are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Sierra Nevada during our vacation.",
+    "entities": [
+      [
+        11,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Mount McKinley for a week.",
+    "entities": [
+      [
+        14,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Taurus Mountains stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Mount Everest is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Scandinavian Mountains.",
+    "entities": [
+      [
+        37,
+        59,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of Mount Everest with friends.",
+    "entities": [
+      [
+        25,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Zagros Mountains someday.",
+    "entities": [
+      [
+        20,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Elbrus in university.",
+    "entities": [
+      [
+        25,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "Taurus Mountains was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Rocky Mountains for a week.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of Denali with friends.",
+    "entities": [
+      [
+        25,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of Kilimanjaro with friends.",
+    "entities": [
+      [
+        25,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Blue Ridge Mountains.",
+    "entities": [
+      [
+        28,
+        48,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "Vosges is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Rocky Mountains passes.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Himalayas requires proper equipment.",
+    "entities": [
+      [
+        9,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Hindu Kush.",
+    "entities": [
+      [
+        28,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Jura Mountains passes.",
+    "entities": [
+      [
+        28,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Sierra Nevada.",
+    "entities": [
+      [
+        37,
+        50,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Vosges offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Vosges is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "I went to the beach for vacation.",
+    "entities": []
+  },
+  {
+    "text": "The view from Black Forest is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "I took amazing photos at Atlas Mountains.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "Blue Ridge Mountains is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Pyrenees is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Appalachian Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "Great Dividing Range is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Mount McKinley are slowly receding.",
+    "entities": [
+      [
+        16,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Dolomites is spectacular.",
+    "entities": [
+      [
+        22,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Altai Mountains.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Andes stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        5,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "The Alps are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The Altai Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Vosges are slowly receding.",
+    "entities": [
+      [
+        16,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Carpathians has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Brooks Range is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Kilimanjaro stretch across several countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "Brooks Range is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "Mount McKinley is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Rhodope Mountains are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "Andes is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        5,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Mont Blanc requires proper equipment.",
+    "entities": [
+      [
+        9,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Great Dividing Range with friends.",
+    "entities": [
+      [
+        25,
+        45,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in K2 are slowly receding.",
+    "entities": [
+      [
+        16,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "Drakensberg stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to go back to Appalachian Mountains next year.",
+    "entities": [
+      [
+        21,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Black Forest.",
+    "entities": [
+      [
+        28,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Scandinavian Mountains for a week.",
+    "entities": [
+      [
+        14,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Microsoft released a new product yesterday.",
+    "entities": []
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "John works at Google in California.",
+    "entities": []
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "North Africa borders the Mediterranean.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Black Forest someday.",
+    "entities": [
+      [
+        20,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to go back to Denali next year.",
+    "entities": [
+      [
+        21,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "Mont Blanc is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Atlas Mountains next year.",
+    "entities": [
+      [
+        21,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Vosges are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "The Sierra Madre region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "North Africa borders the Mediterranean.",
+    "entities": []
+  },
+  {
+    "text": "Karakoram attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Sudetes is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "The beauty of Altai Mountains is truly majestic.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Carpathians for a week.",
+    "entities": [
+      [
+        14,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Mount Everest last summer.",
+    "entities": [
+      [
+        15,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I went to the beach for vacation.",
+    "entities": []
+  },
+  {
+    "text": "Appalachian Mountains is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "The Vosges offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Drakensberg is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "Alps stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        4,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Rhodope Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Adirondacks stretch across several countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Elbrus is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "The view from Karakoram is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Scandinavian Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Cascade Range last summer.",
+    "entities": [
+      [
+        15,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Pyrenees region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Blue Ridge Mountains last summer.",
+    "entities": [
+      [
+        15,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Sierra Madre requires proper equipment.",
+    "entities": [
+      [
+        9,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "I hiked in the Pindus Mountains last summer.",
+    "entities": [
+      [
+        15,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "The Altai Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "Sierra Madre is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Elbrus someday.",
+    "entities": [
+      [
+        20,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The Appalachian Mountains region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Taurus Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Cascade Range are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Ethiopian Highlands requires proper equipment.",
+    "entities": [
+      [
+        9,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Matterhorn passes.",
+    "entities": [
+      [
+        28,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "The Alps ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Rhodope Mountains passes.",
+    "entities": [
+      [
+        28,
+        45,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Zagros Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Drakensberg are slowly receding.",
+    "entities": [
+      [
+        16,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Sierra Madre someday.",
+    "entities": [
+      [
+        20,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Mount Everest passes.",
+    "entities": [
+      [
+        28,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tatra Mountains has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Elbrus are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "Taurus Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "Denali is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Andes is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sierra Madre are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "I went to the beach for vacation.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of Sierra Madre are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Apennines someday.",
+    "entities": [
+      [
+        20,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Mont Blanc are slowly receding.",
+    "entities": [
+      [
+        16,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Mount Everest is covered in snow.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Ural Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Mount Rainier.",
+    "entities": [
+      [
+        28,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "The mountain range of Dolomites is spectacular.",
+    "entities": [
+      [
+        22,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mount McKinley is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Mount Everest are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Saint Elias Mountains passes.",
+    "entities": [
+      [
+        28,
+        49,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The beauty of Taurus Mountains is truly majestic.",
+    "entities": [
+      [
+        14,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to go back to Adirondacks next year.",
+    "entities": [
+      [
+        21,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "The Dolomites region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Carpathians offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We reached the base camp of Vosges.",
+    "entities": [
+      [
+        28,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The beauty of Mount Rainier is truly majestic.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "Mount Everest is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Tian Shan passes.",
+    "entities": [
+      [
+        28,
+        37,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Adirondacks was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Rocky Mountains.",
+    "entities": [
+      [
+        37,
+        52,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Mount Rainier.",
+    "entities": [
+      [
+        25,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "The Black Forest stretch across several countries.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Caucasus Mountains.",
+    "entities": [
+      [
+        28,
+        46,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "Matterhorn attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mont Blanc is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I hiked in the Ethiopian Highlands last summer.",
+    "entities": [
+      [
+        15,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Carpathians is covered in snow.",
+    "entities": [
+      [
+        14,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mount Rainier towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The Adirondacks region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of K2 are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Kilimanjaro next year.",
+    "entities": [
+      [
+        21,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Zagros Mountains stretch across several countries.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "We climbed Denali during our vacation.",
+    "entities": [
+      [
+        11,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Zagros Mountains.",
+    "entities": [
+      [
+        37,
+        53,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "Dolomites is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Altai Mountains in university.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "She painted a beautiful landscape.",
+    "entities": []
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "John works at Google in California.",
+    "entities": []
+  },
+  {
+    "text": "The Pyrenees stretch across several countries.",
+    "entities": [
+      [
+        4,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "I hiked in the Andes last summer.",
+    "entities": [
+      [
+        15,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tatra Mountains is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Southern Alps.",
+    "entities": [
+      [
+        25,
+        38,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Tian Shan in university.",
+    "entities": [
+      [
+        25,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Adirondacks are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Altai Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "The Caucasus Mountains region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Denali.",
+    "entities": [
+      [
+        37,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Scandinavian Mountains is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Great Dividing Range was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        37,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Andes.",
+    "entities": [
+      [
+        37,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "Climbing K2 requires proper equipment.",
+    "entities": [
+      [
+        9,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Tian Shan is spectacular.",
+    "entities": [
+      [
+        22,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Ethiopian Highlands is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Northern Italy has delicious cuisine.",
+    "entities": []
+  },
+  {
+    "text": "Ethiopian Highlands attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Ural Mountains in university.",
+    "entities": [
+      [
+        25,
+        39,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Northern Italy has delicious cuisine.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "The mountain range of Vosges is spectacular.",
+    "entities": [
+      [
+        22,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "Microsoft released a new product yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "Mont Blanc attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Great Dividing Range next year.",
+    "entities": [
+      [
+        21,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Adirondacks next year.",
+    "entities": [
+      [
+        21,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Taurus Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "Sierra Madre is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "Carpathians towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Vosges is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Rocky Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "The Zagros Mountains are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mount Rainier is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Hindu Kush are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "I hiked in the Southern Alps last summer.",
+    "entities": [
+      [
+        15,
+        28,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Denali someday.",
+    "entities": [
+      [
+        20,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "Pindus Mountains stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "I went to the beach for vacation.",
+    "entities": []
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The view from Elbrus is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Alps in university.",
+    "entities": [
+      [
+        25,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I visited Paris last summer.",
+    "entities": []
+  },
+  {
+    "text": "The beauty of Mount Fuji is truly majestic.",
+    "entities": [
+      [
+        14,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Blue Ridge Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "The Vosges form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "The Sahara Desert is extremely hot.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Elbrus is covered in snow.",
+    "entities": [
+      [
+        14,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Kunlun Mountains someday.",
+    "entities": [
+      [
+        20,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "The Baltic States have rich history.",
+    "entities": []
+  },
+  {
+    "text": "The view from Andes is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        19,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Mont Blanc is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tatra Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I studied the geology of Carpathians in university.",
+    "entities": [
+      [
+        25,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "I hiked in the Carpathians last summer.",
+    "entities": [
+      [
+        15,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I visited Paris last summer.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Rocky Mountains is covered in snow.",
+    "entities": [
+      [
+        14,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "K2 is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        2,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Microsoft released a new product yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Vosges towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I dream of visiting Great Dividing Range someday.",
+    "entities": [
+      [
+        20,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Altai Mountains has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "He studies biology at the university.",
+    "entities": []
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "The Caucasus Mountains form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Ural Mountains stretch across several countries.",
+    "entities": [
+      [
+        4,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I camped near Denali for a week.",
+    "entities": [
+      [
+        14,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Hindu Kush was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Pamir Mountains passes.",
+    "entities": [
+      [
+        28,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "The K2 region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "The Kilimanjaro stretch across several countries.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "Tesla announced new electric vehicles.",
+    "entities": []
+  },
+  {
+    "text": "The Scottish Highlands are green and beautiful.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Apennines requires proper equipment.",
+    "entities": [
+      [
+        9,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Eastern Europe is known for its culture.",
+    "entities": []
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "She met Barack Obama at the conference.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of Pyrenees with friends.",
+    "entities": [
+      [
+        25,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "The summit of Matterhorn is covered in snow.",
+    "entities": [
+      [
+        14,
+        24,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern Alps stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Carpathians has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Caribbean islands have crystal clear water.",
+    "entities": []
+  },
+  {
+    "text": "The Drakensberg ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "Taurus Mountains has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "The city skyline looks beautiful at night.",
+    "entities": []
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "Adirondacks towers above the surrounding landscape.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Saint Elias Mountains stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "Rhodope Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Trekking through Pindus Mountains was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Hindu Kush stretch across several countries.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We drove through the scenic Appalachian Mountains passes.",
+    "entities": [
+      [
+        28,
+        49,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of Carpathians.",
+    "entities": [
+      [
+        28,
+        39,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "The Cascade Range stretch across several countries.",
+    "entities": [
+      [
+        4,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Appalachian Mountains is spectacular.",
+    "entities": [
+      [
+        22,
+        43,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Pamir Mountains attracts thousands of climbers every year.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Alps is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        4,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Mount Fuji are slowly receding.",
+    "entities": [
+      [
+        16,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The garden is full of colorful flowers.",
+    "entities": []
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Mount Everest are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Brooks Range offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "Saint Elias Mountains is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "I camped near Carpathians for a week.",
+    "entities": [
+      [
+        14,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "The view from Scandinavian Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kunlun Mountains offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Caucasus Mountains is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Northern Italy has delicious cuisine.",
+    "entities": []
+  },
+  {
+    "text": "The Mediterranean Sea is popular with tourists.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The Sudetes region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We climbed Appalachian Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Mount Rainier passes.",
+    "entities": [
+      [
+        28,
+        41,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kilimanjaro is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I'm learning to play the piano.",
+    "entities": []
+  },
+  {
+    "text": "The Dolomites offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The beauty of Caucasus Mountains is truly majestic.",
+    "entities": [
+      [
+        14,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Hindu Kush offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The beauty of Apennines is truly majestic.",
+    "entities": [
+      [
+        14,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Elbrus offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kilimanjaro stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Pyrenees stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        8,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Southern Alps are slowly receding.",
+    "entities": [
+      [
+        16,
+        29,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "The Great Barrier Reef is in Australia.",
+    "entities": []
+  },
+  {
+    "text": "Black Forest is the highest peak in the region.",
+    "entities": [
+      [
+        0,
+        12,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "The restaurant served delicious food.",
+    "entities": []
+  },
+  {
+    "text": "The Drakensberg ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Rhodope Mountains was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Himalayas is spectacular.",
+    "entities": [
+      [
+        22,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Altai Mountains with friends.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Andes offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        5,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Mount Fuji are slowly receding.",
+    "entities": [
+      [
+        16,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Dolomites is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        9,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I took amazing photos at Altai Mountains.",
+    "entities": [
+      [
+        25,
+        40,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We flew to Tokyo on Japan Airlines.",
+    "entities": []
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "The concert was sold out.",
+    "entities": []
+  },
+  {
+    "text": "The Congo Basin has dense rainforests.",
+    "entities": []
+  },
+  {
+    "text": "The Pacific Ocean covers a vast area.",
+    "entities": []
+  },
+  {
+    "text": "We reached the base camp of K2.",
+    "entities": [
+      [
+        28,
+        30,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "Cape Town is a beautiful city in South Africa.",
+    "entities": []
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "The Nile flows through Egypt and Sudan.",
+    "entities": []
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "The Amazon River is the longest in South America.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Dolomites are slowly receding.",
+    "entities": [
+      [
+        16,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The weather is perfect for a picnic.",
+    "entities": []
+  },
+  {
+    "text": "Rocky Mountains is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Middle East has ancient history.",
+    "entities": []
+  },
+  {
+    "text": "The Sudetes offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Climbing Cascade Range requires proper equipment.",
+    "entities": [
+      [
+        9,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Hindu Kush form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        14,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "Mary graduated from Harvard University.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Taurus Mountains are slowly receding.",
+    "entities": [
+      [
+        16,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The coffee shop has great atmosphere.",
+    "entities": []
+  },
+  {
+    "text": "I want to go back to Hindu Kush next year.",
+    "entities": [
+      [
+        21,
+        31,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Tatra Mountains stands at over 8000 meters.",
+    "entities": [
+      [
+        0,
+        15,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Appalachian Mountains are slowly receding.",
+    "entities": [
+      [
+        16,
+        37,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Atlantic coast has beautiful beaches.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Blue Ridge Mountains are slowly receding.",
+    "entities": [
+      [
+        16,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "The Great Plains stretch across America.",
+    "entities": []
+  },
+  {
+    "text": "She moved to Silicon Valley for work.",
+    "entities": []
+  },
+  {
+    "text": "We climbed Appalachian Mountains during our vacation.",
+    "entities": [
+      [
+        11,
+        32,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southern California has perfect weather.",
+    "entities": []
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "I dream of visiting Mount Everest someday.",
+    "entities": [
+      [
+        20,
+        33,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Elbrus was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        6,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Brooks Range form a natural border between countries.",
+    "entities": [
+      [
+        4,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I bought tickets to see Taylor Swift.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Apennines are slowly receding.",
+    "entities": [
+      [
+        16,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Kunlun Mountains is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        16,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "I bought a new laptop yesterday.",
+    "entities": []
+  },
+  {
+    "text": "The movie was entertaining and funny.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "She works as a software engineer.",
+    "entities": []
+  },
+  {
+    "text": "He runs a successful business.",
+    "entities": []
+  },
+  {
+    "text": "Climbing Kunlun Mountains requires proper equipment.",
+    "entities": [
+      [
+        9,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Mount Rainier is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        27,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Drakensberg is known for its unique rock formations.",
+    "entities": [
+      [
+        0,
+        11,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "Trekking through Andes was an unforgettable experience.",
+    "entities": [
+      [
+        17,
+        22,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The view from Appalachian Mountains is absolutely spectacular.",
+    "entities": [
+      [
+        14,
+        35,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "Southern Alps is a sacred mountain in local culture.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Adirondacks with friends.",
+    "entities": [
+      [
+        25,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Mount Rainier offers excellent skiing opportunities.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Latin America has vibrant cultures.",
+    "entities": []
+  },
+  {
+    "text": "New Zealand is a peaceful island nation.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Sierra Nevada.",
+    "entities": [
+      [
+        37,
+        50,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Mount Everest offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Saint Elias Mountains is a UNESCO World Heritage Site.",
+    "entities": [
+      [
+        0,
+        21,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The mountain range of Great Dividing Range is spectacular.",
+    "entities": [
+      [
+        22,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The peaks of Matterhorn are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        23,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Zagros Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        20,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We took a walk in the park.",
+    "entities": []
+  },
+  {
+    "text": "Robert lives in New York City.",
+    "entities": []
+  },
+  {
+    "text": "I enjoy listening to classical music.",
+    "entities": []
+  },
+  {
+    "text": "We played tennis on Sunday morning.",
+    "entities": []
+  },
+  {
+    "text": "The peaks of Sierra Madre are snow-capped year-round.",
+    "entities": [
+      [
+        13,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I traveled through Central America last year.",
+    "entities": []
+  },
+  {
+    "text": "I read a book by Ernest Hemingway.",
+    "entities": []
+  },
+  {
+    "text": "The novel won several literary awards.",
+    "entities": []
+  },
+  {
+    "text": "I explored the trails of Aconcagua with friends.",
+    "entities": [
+      [
+        25,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited a museum downtown.",
+    "entities": []
+  },
+  {
+    "text": "The glaciers in Great Dividing Range are slowly receding.",
+    "entities": [
+      [
+        16,
+        36,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Southeast Asia attracts many tourists.",
+    "entities": []
+  },
+  {
+    "text": "Hindu Kush was formed millions of years ago.",
+    "entities": [
+      [
+        0,
+        10,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I love reading books in my spare time.",
+    "entities": []
+  },
+  {
+    "text": "The Appalachian Mountains offer breathtaking views.",
+    "entities": [
+      [
+        4,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "We drove through the scenic Jura Mountains passes.",
+    "entities": [
+      [
+        28,
+        42,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Jura Mountains.",
+    "entities": [
+      [
+        37,
+        51,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I want to visit Scandinavia next summer.",
+    "entities": []
+  },
+  {
+    "text": "Sub-Saharan Africa is incredibly diverse.",
+    "entities": []
+  },
+  {
+    "text": "We witnessed a stunning sunrise over Matterhorn.",
+    "entities": [
+      [
+        37,
+        47,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I explored the trails of Ethiopian Highlands with friends.",
+    "entities": [
+      [
+        25,
+        44,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "I work for Amazon Web Services.",
+    "entities": []
+  },
+  {
+    "text": "I studied the geology of Dolomites in university.",
+    "entities": [
+      [
+        25,
+        34,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The Cascade Range are home to diverse wildlife.",
+    "entities": [
+      [
+        4,
+        17,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Central Asia has vast steppes.",
+    "entities": []
+  },
+  {
+    "text": "Western Europe has many historic cities.",
+    "entities": []
+  },
+  {
+    "text": "The Ural Mountains region is popular with tourists.",
+    "entities": [
+      [
+        4,
+        18,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "Cascade Range has several challenging climbing routes.",
+    "entities": [
+      [
+        0,
+        13,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "The glaciers in Tian Shan are slowly receding.",
+    "entities": [
+      [
+        16,
+        25,
+        "MOUNTAIN"
+      ]
+    ]
+  },
+  {
+    "text": "We visited the French Riviera.",
+    "entities": []
+  },
+  {
+    "text": "The Scandinavian Mountains ecosystem is incredibly diverse.",
+    "entities": [
+      [
+        4,
+        26,
+        "MOUNTAIN"
+      ]
+    ]
+  }
+]
